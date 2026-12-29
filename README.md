@@ -83,4 +83,4 @@
 
 Dirilis di bawah lisensi **[MIT License](LICENSE)** — bebas digunakan, dimodifikasi, dan dibagikan kembali untuk proyek pribadi maupun komersial.
 
-Dikembangkan oleh **[Opinikoe.id](https://www.opinikoe.id/)**.
+Dibuat dengan ❤️ oleh [Opinikoe.id](https://www.opinikoe.id/) & [kolabeli.id](https://kolabeli.id/) — Karya Anak Indonesia untuk Ekosistem WordPress.
