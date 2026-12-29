@@ -83,4 +83,10 @@
 
 Dirilis di bawah lisensi **[MIT License](LICENSE)** — bebas digunakan, dimodifikasi, dan dibagikan kembali untuk proyek pribadi maupun komersial.
 
+## Kontributor
+
+- **Usman Arjuna** ([@usman82](https://github.com/usman82)) — Creator & Maintainer
+
+---
+
 Dibuat dengan ❤️ oleh [Opinikoe.id](https://www.opinikoe.id/) & [kolabeli.id](https://kolabeli.id/) — Karya Anak Indonesia untuk Ekosistem WordPress.
